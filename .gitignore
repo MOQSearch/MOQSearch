@@ -9,3 +9,8 @@ node_modules/
 *.sqlite3
 chroma_data/
 worker_data/
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
